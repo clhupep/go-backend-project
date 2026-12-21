@@ -6,8 +6,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/jackc/pgx/v5/pgconn"
 	"go-backend-project/internal/service"
+
+	"github.com/jackc/pgx/v5/pgconn"
 )
 
 type UserDB struct{ DB *sql.DB }
@@ -48,3 +49,5 @@ func (u *UserDB) GetRole(ctx context.Context, id int64) (string, error) {
 	}
 	return role, nil
 }
+
+//kljawdkjadwjjkdakjdjkladkjlalwdjk
